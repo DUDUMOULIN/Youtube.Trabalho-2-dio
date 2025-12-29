@@ -1,0 +1,160 @@
+body{
+    grid-template-columns: 1fr 3fr 3fr;
+    grid-template-rows: 100px 400px 300px;
+    grid-template-areas:
+    "header header header"
+    "main main navegador"
+    "main main navegador";
+    display: grid;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 999;
+    background: white;
+    
+}
+.texto{
+    position: center;
+    margin-top: 300px;
+}
+
+body{
+font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 0%;
+ max-width: 100%;
+}
+header{
+grid-area: header;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 10px 15px;
+gap: 1px;
+
+
+
+   
+}
+main{
+grid-area: main;
+width: 952;
+height: 746;
+opacity: 1;
+top: 84px;
+left: 75px;
+gap: 16px;
+
+   
+}
+img{
+    display: inline-block;
+    max-width: 100%;
+    position: static;
+    z-index: 2px;
+    
+    
+
+}
+menu{
+grid-area: navegador; 
+display: flex;
+flex-direction: column;
+gap: 1px;
+
+
+
+}
+.search{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+.Pesquisar{
+    display: inline;
+    right: auto;
+    cursor: pointer;
+    
+}
+    
+
+.infor{
+    display: inline-block;
+    margin-top: 8px;
+    
+}
+.input-lupa{
+    margin: 1px solid #ccc;
+}
+
+
+
+
+
+
+.search-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 500px;      
+    max-width: 100%;
+    margin-right: 100px;  
+
+}
+
+.search-box input {
+    background-image: url(/2°segunda-explicaco/img.header/search.png);
+    background-repeat: no-repeat;
+    background-position: center right;
+    width: 110%;
+    height: 30px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    outline: none;
+}
+.descricao{
+    display: inline ;
+    flex-direction: column;
+    max-width: 10000px;
+    font-size: 14px;
+    margin: 0;
+}
+
+menu div img{
+    object-fit: cover;
+    
+}
+.YouTubelogo{
+    display: block;
+    left: 20px;
+    margin-right: 500px;
+}
+
+.video{
+    width: 70%;
+}
+
+.imgvideo{
+   float: left;
+   margin-right: 4px;
+   gap: 1px;
+   margin-bottom: 0;
+}
+.descricao h5{
+    font-weight: bold;
+    font-size: 15px;
+    padding: 1px;
+
+}
+.icones{
+    margin-left: 20px;
+}
+.escrita{
+    font-weight: bold;
+    font-size: 16px;
+}
